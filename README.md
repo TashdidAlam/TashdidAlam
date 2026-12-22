@@ -8,6 +8,7 @@
 
 📍 Dhaka, Bangladesh &nbsp;•&nbsp; 💼 BRAC IT
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6A25D1?style=for-the-badge)](https://tashdidalam.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tashdid-alam68/)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/tashdid-alam)
 [![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-7B2FE0?style=for-the-badge)](https://learn.microsoft.com/en-us/users/tashdidalam-5188/)
