@@ -1,6 +1,6 @@
 <div align="center">
 
-![DevOps loop: plan, code, build, test, release, deploy, operate, monitor](assets/banner.svg)
+![DevOps loop: plan, code, build, test, release, deploy, operate, monitor](assets/devops-banner.svg)
 
 # Hey there! 👋 I'm Tashdid Alam
 
