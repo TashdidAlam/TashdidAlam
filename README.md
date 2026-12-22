@@ -18,7 +18,7 @@
 ![4+ years in cloud and DevOps](https://img.shields.io/badge/⏳_Experience-4+_years-FF5D5D?style=flat-square&labelColor=1f2a44)
 ![7 certifications](https://img.shields.io/badge/🏅_Certifications-7-FF9F1C?style=flat-square&labelColor=1f2a44)
 ![20-30% client cloud cost cut](https://img.shields.io/badge/💸_Client_cloud_costs-cut_20--30%25-2EC4B6?style=flat-square&labelColor=1f2a44)
-![150+ KodeKloud tasks](https://img.shields.io/badge/🧪_KodeKloud_tasks-150+-3A86FF?style=flat-square&labelColor=1f2a44)
+![5+ enterprise client projects](https://img.shields.io/badge/🏢_Enterprise_client_projects-5+-3A86FF?style=flat-square&labelColor=1f2a44)
 ![200+ Microsoft Learn badges](https://img.shields.io/badge/📚_MS_Learn_badges-200+-8338EC?style=flat-square&labelColor=1f2a44)
 
 </div>
@@ -29,7 +29,7 @@ I turn "can you set this up in the cloud?" into code that does it again and agai
 
 Azure Automation Engineer at BRAC IT. By morning I automate Azure and keep CI/CD pipelines flowing. By night I study AI, cloud and microservices, because my pipelines sleep but I don't. 🌙
 
-- 🔭 **Now:** automating Azure with Bicep, Python and Azure DevOps pipelines, and keeping Data Factory, Databricks and Data Lake environments happy
+- 🔭 **Now:** automating Azure with Bicep, Python and Azure DevOps pipelines, and keeping Data Factory, Databricks and Data Lake environments happy. Client cloud costs cut by 10-15%
 - 🏆 **Before:** led a team of infrastructure engineers at BJIT, where we cut client cloud costs by 20-30%
 - 🌱 **Learning:** AWS Solutions Architect - Professional and Certified Kubernetes Administrator (CKA)
 - ⚡ **Fun fact:** I don't always write documentation, but when I do, I make it more mysterious than a Dan Brown novel 📜🕵️‍♂️
@@ -68,9 +68,11 @@ Azure Automation Engineer at BRAC IT. By morning I automate Azure and keep CI/CD
 
 </div>
 
-## 🚀 Featured projects
+## 🚀 Personal projects
 
-### 🛡️ [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure-hub-spoke-bicep)
+These are my own proof-of-concept builds. The client projects I work on are private, so they stay off this page.
+
+### 🛡️ [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure-hub-spoke-bicep/tree/main/azure-secure-workload)
 
 A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit in a spoke network behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. Tested live in Azure, then torn down to keep the bill happy 💸
 
@@ -148,5 +150,7 @@ Written solutions to 150+ hands-on tasks, including tasks from the 100 Days of D
 <div align="center">
 
 ### 🤝 Got a cloud problem or a DevOps idea? [Let's talk!](https://www.linkedin.com/in/tashdid-alam68/)
+
+Open to remote roles, and happy to talk about cloud and DevOps solutions.
 
 </div>
