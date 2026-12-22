@@ -27,6 +27,8 @@
 
 I turn "can you set this up in the cloud?" into code that does it again and again.
 
+Azure Automation Engineer at BRAC IT. By morning I automate Azure and keep CI/CD pipelines flowing. By night I study AI, cloud and microservices, because my pipelines sleep but I don't. 🌙
+
 - 🔭 **Now:** automating Azure with Bicep, Python and Azure DevOps pipelines, and keeping Data Factory, Databricks and Data Lake environments happy
 - 🏆 **Before:** led a team of infrastructure engineers at BJIT, where we cut client cloud costs by 20-30%
 - 🌱 **Learning:** AWS Solutions Architect - Professional and Certified Kubernetes Administrator (CKA)
