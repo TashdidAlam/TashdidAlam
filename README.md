@@ -1,91 +1,149 @@
-![Tashdid Alam, Azure Automation Engineer, DevOps and Cloud](assets/banner.svg)
+<div align="center">
 
-**Azure Automation Engineer** at BRAC IT, Dhaka, Bangladesh
+![DevOps loop: plan, code, build, test, release, deploy, operate, monitor](assets/banner.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/tashdid-alam68/)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/tashdid-alam)
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-0078D4?style=flat-square)](https://learn.microsoft.com/en-us/users/tashdidalam-5188/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tashdidnazib@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/TashdidAlam)
+# Hey there! 👋 I'm Tashdid Alam
 
-I build and automate cloud infrastructure on Azure and AWS, and have 4+ years of experience in cloud and DevOps. My current work is Azure automation with Bicep, Python and Azure DevOps pipelines, plus support for Data Factory, Databricks and Data Lake environments. Before that I led a team of infrastructure engineers at BJIT, where we cut client cloud costs by 20-30%.
+### ☁️ Azure Automation Engineer | DevOps & Cloud 🚀
 
-## Certifications
+📍 Dhaka, Bangladesh &nbsp;•&nbsp; 💼 BRAC IT
 
-| Provider | Certification |
-|---|---|
-| Microsoft | [DevOps Engineer Expert](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/3da53fab79303083) |
-| Microsoft | [Azure Administrator Associate](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/7c328ab7e118215e) |
-| Microsoft | [Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/ec28dfcb52f944c9) |
-| AWS | [Solutions Architect - Associate](https://www.credly.com/badges/03900b0c-ba6c-40d9-b9c5-1c8fac467a9d) |
-| HashiCorp | [Terraform Associate (003)](https://www.credly.com/badges/97da834a-4f60-40e2-8f27-470516497c27) |
-| Google Cloud | [Generative AI Leader](https://www.credly.com/badges/d4728f6e-c70c-4f48-b38b-11ae2308eaf4) |
-| GitHub | [GitHub Foundations](https://www.credly.com/badges/c087e973-f3bb-4845-a6b8-428847556fb7) |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tashdid-alam68/)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/tashdid-alam)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-7B2FE0?style=for-the-badge)](https://learn.microsoft.com/en-us/users/tashdidalam-5188/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tashdidnazib@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/TashdidAlam)
 
-**Working towards:** AWS Solutions Architect - Professional and Certified Kubernetes Administrator (CKA)
+![4+ years in cloud and DevOps](https://img.shields.io/badge/⏳_Experience-4+_years-FF5D5D?style=flat-square&labelColor=1f2a44)
+![7 certifications](https://img.shields.io/badge/🏅_Certifications-7-FF9F1C?style=flat-square&labelColor=1f2a44)
+![20-30% client cloud cost cut](https://img.shields.io/badge/💸_Client_cloud_costs-cut_20--30%25-2EC4B6?style=flat-square&labelColor=1f2a44)
+![150+ KodeKloud tasks](https://img.shields.io/badge/🧪_KodeKloud_tasks-150+-3A86FF?style=flat-square&labelColor=1f2a44)
+![200+ Microsoft Learn badges](https://img.shields.io/badge/📚_MS_Learn_badges-200+-8338EC?style=flat-square&labelColor=1f2a44)
 
-## Skills
+</div>
 
-| Area | Tools |
-|---|---|
-| Cloud | Microsoft Azure, AWS, GCP |
-| Infrastructure as Code | Bicep, Terraform, ARM templates, CloudFormation |
-| CI/CD and GitOps | Azure DevOps, GitHub Actions, Jenkins, GitLab CI, Argo CD |
-| Containers | Docker, Kubernetes, AKS, Helm |
-| Data platform | Azure Databricks, Data Factory, Data Lake Storage |
-| Monitoring | Prometheus, Grafana, Datadog, ELK Stack, Azure Monitor, CloudWatch |
-| Scripting | Python, Bash, PowerShell, Groovy |
-| Databases and web servers | PostgreSQL, MySQL, MongoDB, Nginx, Apache, Tomcat |
+## 🧙‍♂️ About me
 
-## Featured projects
+I turn "can you set this up in the cloud?" into code that does it again and again.
 
-### [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure_automation_engineer_assessment)
+- 🔭 **Now:** automating Azure with Bicep, Python and Azure DevOps pipelines, and keeping Data Factory, Databricks and Data Lake environments happy
+- 🏆 **Before:** led a team of infrastructure engineers at BJIT, where we cut client cloud costs by 20-30%
+- 🌱 **Learning:** AWS Solutions Architect - Professional and Certified Kubernetes Administrator (CKA)
+- ⚡ **Fun fact:** I don't always write documentation, but when I do, I make it more mysterious than a Dan Brown novel 📜🕵️‍♂️
 
-A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit in a spoke network behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. I tested it live in Azure, then removed the resources.
+## 🏅 Certifications
 
-`Bicep` `Azure DevOps` `Private Endpoints` `Azure Policy` `PowerShell`
+<div align="center">
+
+| [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg" width="100" alt="Microsoft Certified Expert badge">](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/3da53fab79303083) | [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="100" alt="Microsoft Certified Associate badge">](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/7c328ab7e118215e) | [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="100" alt="Microsoft Certified Associate badge">](https://learn.microsoft.com/en-us/users/tashdidalam-5188/credentials/ec28dfcb52f944c9) | [<img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="100" alt="AWS Solutions Architect Associate badge">](https://www.credly.com/badges/03900b0c-ba6c-40d9-b9c5-1c8fac467a9d) |
+|:---:|:---:|:---:|:---:|
+| **DevOps Engineer Expert** | **Azure Administrator** | **Azure AI Engineer** | **AWS Solutions Architect - Associate** |
+
+| [<img src="https://images.credly.com/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" width="100" alt="HashiCorp Terraform Associate badge">](https://www.credly.com/badges/97da834a-4f60-40e2-8f27-470516497c27) | [<img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="100" alt="Google Cloud Generative AI Leader badge">](https://www.credly.com/badges/d4728f6e-c70c-4f48-b38b-11ae2308eaf4) | [<img src="https://images.credly.com/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png" width="100" alt="GitHub Foundations badge">](https://www.credly.com/badges/c087e973-f3bb-4845-a6b8-428847556fb7) |
+|:---:|:---:|:---:|
+| **Terraform Associate (003)** | **Google Generative AI Leader** | **GitHub Foundations** |
+
+*Click a badge to verify it* ✅
+
+</div>
+
+## 🧰 My toolbox
+
+<div align="center">
+
+![Azure, AWS, GCP, Terraform, Docker, Kubernetes, GitHub Actions, Jenkins, GitLab, Ansible, Python, Bash, PowerShell, Linux, Prometheus, Grafana, PostgreSQL, MySQL, MongoDB, Nginx, Git, GitHub](assets/skills.svg)
+
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0067B8?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Data Factory](https://img.shields.io/badge/Data_Factory-1C93D2?style=for-the-badge)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+![ELK Stack](https://img.shields.io/badge/ELK_Stack-00A89D?style=for-the-badge&logo=elastic&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-E7157B?style=for-the-badge)
+
+</div>
+
+## 🚀 Featured projects
+
+### 🛡️ [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure-hub-spoke-bicep)
+
+A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit in a spoke network behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. Tested live in Azure, then torn down to keep the bill happy 💸
+
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat-square)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0067B8?style=flat-square)
+![Private Endpoints](https://img.shields.io/badge/Private_Endpoints-8338EC?style=flat-square)
+![Azure Policy](https://img.shields.io/badge/Azure_Policy-12907F?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-E0357F?style=flat-square)
 
 ```mermaid
 flowchart LR
-    P[Azure DevOps pipeline] -->|Bicep| HUB
+    P[🚀 Azure DevOps pipeline] -->|Bicep| HUB
     P -->|Bicep| SPOKE
     subgraph HUB[Hub VNet]
-        B[Bastion]
-        F[Firewall]
-        D[Private DNS zones]
+        B[🏰 Bastion]
+        F[🔥 Firewall]
+        D[🧭 Private DNS]
     end
     subgraph SPOKE[Spoke VNet]
-        PE[Private Endpoints]
+        PE[🔒 Private Endpoints]
         PE --- A[App Service]
         PE --- S[Azure SQL]
         PE --- ADF[Data Factory]
         PE --- DBX[Databricks]
     end
     HUB <-->|VNet peering| SPOKE
+    classDef pipe fill:#8338ec,stroke:#5a1fb0,color:#ffffff
+    classDef hub fill:#e07a00,stroke:#a85b00,color:#ffffff
+    classDef lock fill:#e63946,stroke:#a82530,color:#ffffff
+    classDef app fill:#2f6fe4,stroke:#1f4da3,color:#ffffff
+    class P pipe
+    class B,F,D hub
+    class PE lock
+    class A,S,ADF,DBX app
 ```
 
-### [SecureFin GitOps](https://github.com/TashdidAlam/secureFin-gitops)
+### 🐙 [SecureFin GitOps](https://github.com/TashdidAlam/secureFin-gitops)
 
-GitOps setup for a sample fintech app on AKS. One Helm chart serves dev, staging and production, and an Argo CD ApplicationSet syncs each environment and corrects drift. Pull requests are checked with GitHub Actions. I tested it live in Azure, then removed the resources.
+GitOps for a sample fintech app on AKS. One Helm chart serves dev, staging and production, and an Argo CD ApplicationSet syncs each environment and corrects drift by itself. Pull requests are checked with GitHub Actions. Also tested live in Azure, then torn down.
 
-`Argo CD` `Helm` `AKS` `GitHub Actions`
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### [KodeKloud Engineer tasks](https://github.com/TashdidAlam/kodekloud_engineer_tasks)
+### 🧪 [KodeKloud Engineer tasks](https://github.com/TashdidAlam/kodekloud_engineer_tasks)
 
 Written solutions to 150+ hands-on tasks, including tasks from the 100 Days of DevOps challenge.
 
-`Linux` `Kubernetes` `Docker` `Ansible` `Jenkins` `Terraform` `Git`
+![Linux](https://img.shields.io/badge/Linux-E0A800?style=flat-square&logo=linux&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
-## Experience
+## 💼 My journey
 
-| Role | Company | Period |
-|---|---|---|
-| Azure Automation Engineer | BRAC IT | May 2026 - Present |
-| Senior DevOps & Cloud Engineer | BJIT Ltd | Aug 2023 - Apr 2026 |
-| Trainee DevOps & Cloud Engineer | BJIT Academy | Apr 2023 - Jul 2023 |
-| SQA Intern | a1qa | Jan 2023 - Mar 2023 |
-| Network Engineering Intern | BRACNet | Sep 2022 - Dec 2022 |
+| | Role | Company | Period |
+|:---:|---|---|---|
+| ☁️ | **Azure Automation Engineer** | BRAC IT | May 2026 - Present |
+| 🚀 | **Senior DevOps & Cloud Engineer** | BJIT Ltd | Aug 2023 - Apr 2026 |
+| 🌱 | **Trainee DevOps & Cloud Engineer** | BJIT Academy | Apr 2023 - Jul 2023 |
+| 🐞 | **SQA Intern** | a1qa | Jan 2023 - Mar 2023 |
+| 🌐 | **Network Engineering Intern** | BRACNet | Sep 2022 - Dec 2022 |
 
-**Awards at BJIT (TechOps Unit):** Best Performer of the Year 2024-2025, Service Delivery Excellence Q1 2024-2025, Best Performer Q4 2023-2024
+### 🏆 Awards at BJIT (TechOps Unit)
 
-**Education:** B.Sc. in Electronics & Communication Engineering, Hajee Mohammad Danesh Science & Technology University, 2022
+- 🥇 Best Performer of the Year, 2024-2025
+- 🌟 Service Delivery Excellence Award, Q1 2024-2025
+- 🎖️ Best Performer Award, Q4 2023-2024
+
+🎓 **B.Sc. in Electronics & Communication Engineering**, Hajee Mohammad Danesh Science & Technology University, 2022
+
+<div align="center">
+
+### 🤝 Got a cloud problem or a DevOps idea? [Let's talk!](https://www.linkedin.com/in/tashdid-alam68/)
+
+</div>

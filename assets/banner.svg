@@ -1,57 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
-  <title id="t">Tashdid Alam, Azure Automation Engineer, DevOps and Cloud</title>
-  <desc id="d">Name and role on the left, and a hub-and-spoke cloud network on the right.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1726"/>
-      <stop offset="1" stop-color="#0f3050"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.2" fill="#6fb7ee" opacity=".16"/>
-    </pattern>
-  </defs>
-  <rect width="1280" height="340" rx="14" fill="url(#bg)"/>
-  <rect width="1280" height="340" rx="14" fill="url(#grid)"/>
-
-  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-    <text x="72" y="150" font-size="72" font-weight="700" fill="#ffffff">Tashdid Alam</text>
-    <text x="74" y="204" font-size="32" font-weight="600" fill="#6fc3ff">Azure Automation Engineer</text>
-    <text x="74" y="248" font-size="27" fill="#c5d6e6">DevOps &amp; Cloud</text>
-  </g>
-
-  <g stroke="#4da3e0" stroke-width="2.5" fill="none">
-    <path d="M960 170 L780 80"/>
-    <path d="M960 170 L960 52"/>
-    <path d="M960 170 L1140 80"/>
-    <path d="M960 170 L780 260"/>
-    <path d="M960 170 L960 288"/>
-    <path d="M960 170 L1140 260"/>
-  </g>
-  <g fill="#ffb454">
-    <circle cx="884" cy="132" r="5"/>
-    <circle cx="1036" cy="132" r="5"/>
-    <circle cx="884" cy="208" r="5"/>
-    <circle cx="1036" cy="208" r="5"/>
-  </g>
-
-  <circle cx="960" cy="170" r="56" fill="#0b1726"/>
-  <circle cx="960" cy="170" r="50" fill="#0078d4"/>
-  <path d="M937 188 a14 14 0 0 1 1 -28 a21 21 0 0 1 40 -4 a16 16 0 0 1 4 32 z" fill="#ffffff"/>
-
-  <g fill="#12283f" stroke="#4da3e0" stroke-width="2">
-    <rect x="695" y="56" width="170" height="48" rx="10"/>
-    <rect x="875" y="28" width="170" height="48" rx="10"/>
-    <rect x="1055" y="56" width="170" height="48" rx="10" />
-    <rect x="695" y="236" width="170" height="48" rx="10"/>
-    <rect x="875" y="264" width="170" height="48" rx="10"/>
-    <rect x="1055" y="236" width="170" height="48" rx="10"/>
-  </g>
-  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">
-    <text x="780" y="87">Bicep</text>
-    <text x="960" y="59">Pipelines</text>
-    <text x="1140" y="87">Terraform</text>
-    <text x="780" y="267">Kubernetes</text>
-    <text x="960" y="295">GitOps</text>
-    <text x="1140" y="267">Databricks</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 470" role="img" aria-labelledby="t">
+<title id="t">DevOps: plan, code, build, test, release, deploy, operate, monitor</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4e6"/><stop offset=".5" stop-color="#f3efff"/><stop offset="1" stop-color="#e3fbf6"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#33415c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<style>
+.flow{stroke-dasharray:9 8;animation:flow 1.2s linear infinite}
+.spin{animation:spin 8s linear infinite}
+.bob{animation:bob 1.6s ease-in-out infinite}
+.pop{animation:pop 3s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-17}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes pop{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.flow,.spin,.bob,.pop{animation:none}}
+</style>
+<rect width="1280" height="470" rx="18" fill="url(#bg)"/>
+<circle class="pop" style="animation-delay:-0.0s" cx="60" cy="60" r="6" fill="#ff5d5d"/>
+<path class="pop" style="animation-delay:-0.4s" d="M113 130 H127 M120 123 V137" stroke="#ff9f1c" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-0.8s" d="M58 227 L66 241 H50 z" fill="none" stroke="#2ec4b6" stroke-width="3.5" stroke-linejoin="round"/>
+<circle class="pop" style="animation-delay:-1.2s" cx="150" cy="300" r="6" fill="#3a86ff"/>
+<path class="pop" style="animation-delay:-1.6s" d="M63 410 H77 M70 403 V417" stroke="#8338ec" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-2.0s" d="M150 432 L158 446 H142 z" fill="none" stroke="#ff4d9d" stroke-width="3.5" stroke-linejoin="round"/>
+<circle class="pop" style="animation-delay:-2.4s" cx="1215" cy="50" r="6" fill="#ff5d5d"/>
+<path class="pop" style="animation-delay:-2.8s" d="M1158 140 H1172 M1165 133 V147" stroke="#ff9f1c" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-3.2s" d="M1225 232 L1233 246 H1217 z" fill="none" stroke="#2ec4b6" stroke-width="3.5" stroke-linejoin="round"/>
+<circle class="pop" style="animation-delay:-3.6s" cx="1140" cy="310" r="6" fill="#3a86ff"/>
+<path class="pop" style="animation-delay:-4.0s" d="M1208 400 H1222 M1215 393 V407" stroke="#8338ec" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-4.4s" d="M1135 432 L1143 446 H1127 z" fill="none" stroke="#ff4d9d" stroke-width="3.5" stroke-linejoin="round"/>
+<circle class="pop" style="animation-delay:-4.8s" cx="372" cy="150" r="6" fill="#ff5d5d"/>
+<path class="pop" style="animation-delay:-5.2s" d="M633 140 H647 M640 133 V147" stroke="#ff9f1c" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-5.6s" d="M905 127 L913 141 H897 z" fill="none" stroke="#2ec4b6" stroke-width="3.5" stroke-linejoin="round"/>
+<circle class="pop" style="animation-delay:-6.0s" cx="372" cy="345" r="6" fill="#3a86ff"/>
+<path class="pop" style="animation-delay:-6.4s" d="M898 335 H912 M905 328 V342" stroke="#8338ec" stroke-width="4" stroke-linecap="round"/>
+<path class="pop" style="animation-delay:-6.8s" d="M640 337 L648 351 H632 z" fill="none" stroke="#ff4d9d" stroke-width="3.5" stroke-linejoin="round"/>
+<path class="flow" d="M290 56 Q373.5 16 457 56" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M457 396 Q373.5 436 290 396" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M557 56 Q640.0 16 723 56" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M723 396 Q640.0 436 557 396" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M823 56 Q906.5 16 990 56" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M990 396 Q906.5 436 823 396" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M1090 62 C1205 72 1205 380 1090 390" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path class="flow" d="M190 390 C75 380 75 72 190 62" fill="none" stroke="#33415c" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<g transform="translate(227 6)" fill="none" stroke-width="41" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 162 V287 H42 A62.5 62.5 0 0 0 42 162 z" stroke="#1f2a44" stroke-width="41"/>
+<path d="M249 242.0 A45.0 45.0 0 1 0 236 274.0" stroke="#1f2a44" stroke-width="35"/>
+<path d="M165 244.0 H250" stroke="#1f2a44" stroke-width="17"/>
+<path d="M300 197 L345 287 L390 197" stroke="#1f2a44" stroke-width="35"/>
+<path d="M439 224.5 A62.5 62.5 0 1 1 564.0 224.5 A62.5 62.5 0 1 1 439 224.5 z" stroke="#1f2a44" stroke-width="41"/>
+<path d="M620 197 V328 M620 242.0 A45.0 45.0 0 1 1 710 242.0 A45.0 45.0 0 1 1 620 242.0" stroke="#1f2a44" stroke-width="35"/>
+<path d="M832 204 C815 193 768 191 768 218 C768 247 836 235 836 266 C836 293 782 291 762 278" stroke="#1f2a44" stroke-width="35"/>
+</g>
+<g transform="translate(222 0)" fill="none" stroke-width="41" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 162 V287 H42 A62.5 62.5 0 0 0 42 162 z" stroke="#ff5d5d" stroke-width="41"/>
+<path d="M249 242.0 A45.0 45.0 0 1 0 236 274.0" stroke="#ff9f1c" stroke-width="35"/>
+<path d="M165 244.0 H250" stroke="#ff9f1c" stroke-width="17"/>
+<path d="M300 197 L345 287 L390 197" stroke="#2ec4b6" stroke-width="35"/>
+<path d="M439 224.5 A62.5 62.5 0 1 1 564.0 224.5 A62.5 62.5 0 1 1 439 224.5 z" stroke="#3a86ff" stroke-width="41"/>
+<path d="M620 197 V328 M620 242.0 A45.0 45.0 0 1 1 710 242.0 A45.0 45.0 0 1 1 620 242.0" stroke="#8338ec" stroke-width="35"/>
+<path d="M832 204 C815 193 768 191 768 218 C768 247 836 235 836 266 C836 293 782 291 762 278" stroke="#ff4d9d" stroke-width="35"/>
+</g>
+<circle cx="240" cy="62" r="37" fill="#e63946" stroke="#fff" stroke-width="5"/><g transform="translate(240 62)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-14" width="26" height="30" rx="4"/><path d="M-5 -17 H5 V-11 H-5 z M-6 -3 H6 M-6 4 H6 M-6 11 H1"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="240" y="126" font-size="24" font-weight="700" fill="#e63946" text-anchor="middle">Plan</text>
+<circle cx="507" cy="62" r="37" fill="#e07a00" stroke="#fff" stroke-width="5"/><g transform="translate(507 62)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -9 L-17 0 L-8 9 M8 -9 L17 0 L8 9 M3 -13 L-3 13"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="507" y="126" font-size="24" font-weight="700" fill="#e07a00" text-anchor="middle">Code</text>
+<circle cx="773" cy="62" r="37" fill="#12907f" stroke="#fff" stroke-width="5"/><g transform="translate(773 62)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -8 L0 -16 L14 -8 V8 L0 16 L-14 8 z M-14 -8 L0 0 L14 -8 M0 0 V16"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="773" y="126" font-size="24" font-weight="700" fill="#12907f" text-anchor="middle">Build</text>
+<circle cx="1040" cy="62" r="37" fill="#2f6fe4" stroke="#fff" stroke-width="5"/><g transform="translate(1040 62)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -16 H6 M-4 -16 V-4 L-14 13 A3 3 0 0 0 -11 16 H11 A3 3 0 0 0 14 13 L4 -4 V-16 M-9 6 H9"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="1040" y="126" font-size="24" font-weight="700" fill="#2f6fe4" text-anchor="middle">Test</text>
+<circle cx="1040" cy="390" r="37" fill="#7b2fe0" stroke="#fff" stroke-width="5"/><g transform="translate(1040 390)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 -7 L0 -15 L16 -7 V8 L0 16 L-16 8 z M-16 -7 L0 1 L16 -7 M-8 -11 L8 -3 V4"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="1040" y="454" font-size="24" font-weight="700" fill="#7b2fe0" text-anchor="middle">Release</text>
+<circle cx="773" cy="390" r="37" fill="#e0357f" stroke="#fff" stroke-width="5"/><g transform="translate(773 390)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><g class="bob"><path d="M0 -19 C9 -12 10 -2 7 8 H-7 C-10 -2 -9 -12 0 -19 z M-8 -1 L-15 8 L-7 8 M8 -1 L15 8 L7 8 M-3 14 V18 M3 14 V18"/><circle cy="-6" r="3"/></g></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="773" y="454" font-size="24" font-weight="700" fill="#e0357f" text-anchor="middle">Deploy</text>
+<circle cx="507" cy="390" r="37" fill="#0f8a9d" stroke="#fff" stroke-width="5"/><g transform="translate(507 390)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><g class="spin"><circle r="6"/><circle r="12"/><path d="M0 -12 V-17 M0 12 V17 M-12 0 H-17 M12 0 H17 M-8.5 -8.5 L-12 -12 M8.5 8.5 L12 12 M-8.5 8.5 L-12 12 M8.5 -8.5 L12 -12"/></g></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="507" y="454" font-size="24" font-weight="700" fill="#0f8a9d" text-anchor="middle">Operate</text>
+<circle cx="240" cy="390" r="37" fill="#3d8b1f" stroke="#fff" stroke-width="5"/><g transform="translate(240 390)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-14" width="34" height="23" rx="3"/><path d="M-6 16 H6 M0 9 V16 M-12 -2 H-6 L-2 -8 L3 4 L6 -2 H12"/></g><text font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" x="240" y="454" font-size="24" font-weight="700" fill="#3d8b1f" text-anchor="middle">Monitor</text>
 </svg>
