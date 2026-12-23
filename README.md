@@ -99,7 +99,7 @@ flowchart LR
 
 ### 🛟 [Self-healing Kubernetes releases](https://github.com/TashdidAlam/release-guard)
 
-A new version of an app first gets a small share of the traffic on a local Kubernetes cluster. Prometheus measures its errors and speed, and Argo Rollouts continues the release or takes it back by itself. That cut the failed requests in the first 10 minutes of a bad release from 12.6% to 0.65%. Five planned failures each have an incident report.
+A new version of an app first gets a small share of the traffic. Prometheus measures its errors and speed. If the numbers are good, Argo Rollouts brings the new version to all users step by step. If not, the old version comes back by itself, and an alert fires.
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
