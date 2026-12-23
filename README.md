@@ -213,6 +213,6 @@ Written solutions to 150+ hands-on tasks, including tasks from the 100 Days of D
 
 ### 🤝 Got a cloud problem or a DevOps idea? [Let's talk!](https://www.linkedin.com/in/tashdid-alam68/)
 
-Open to remote roles, and happy to talk about cloud and DevOps solutions.
+Open to collaboration, and happy to talk about cloud and DevOps solutions.
 
 </div>
