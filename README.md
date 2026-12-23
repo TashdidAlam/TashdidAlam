@@ -99,7 +99,7 @@ flowchart LR
 
 ### 💰 [AWS cost advisor](https://github.com/TashdidAlam/cost-advisor)
 
-A Python tool that finds AWS resources that cost money without being used. Fixed rules find the waste and calculate the possible savings. An optional AI step only explains the findings. The tool never changes anything in the account.
+A Python tool that finds AWS resources that cost money without being used. Fixed rules find the waste and calculate the possible savings. An optional AI step only explains the findings.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![boto3](https://img.shields.io/badge/boto3-E07A00?style=flat-square)
