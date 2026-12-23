@@ -70,7 +70,7 @@ Hi, I'm Tashdid, Azure Automation Engineer at BRAC IT. I automate tasks and keep
 
 ## 🚀 Personal projects
 
-These are my own proof-of-concept builds. The client projects I work on are private, so they stay off this page.
+Projects I designed and built myself, from infrastructure to release and monitoring.
 
 ### 🔐 [AWS DevSecOps pipeline](https://github.com/TashdidAlam/platform-app)
 
