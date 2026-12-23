@@ -72,6 +72,41 @@ Azure Automation Engineer at BRAC IT. By morning I automate Azure and keep CI/CD
 
 These are my own proof-of-concept builds. The client projects I work on are private, so they stay off this page.
 
+### 🔐 [AWS DevSecOps pipeline](https://github.com/TashdidAlam/platform-app)
+
+A web app goes from pull request to production on AWS through automatic security checks. The image is built once, scanned and signed, then staging and production run that same image. GitHub logs in to AWS without stored keys, and Terraform creates and removes the whole environment. The infrastructure code is in [platform-infra](https://github.com/TashdidAlam/platform-infra).
+
+![AWS](https://img.shields.io/badge/AWS-E07A00?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-ED7100?style=flat-square)
+![CodeQL](https://img.shields.io/badge/CodeQL-1F2A44?style=flat-square)
+![Cosign](https://img.shields.io/badge/Cosign-2F2E71?style=flat-square)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square)
+
+```mermaid
+flowchart LR
+    PR[🔎 Pull request checks] --> B[📦 Build and scan] --> S[✍️ Sign] --> ST[🧪 Staging and ZAP scan] --> A[🙋 Approval] --> P[🚀 Production]
+    classDef check fill:#e63946,stroke:#a82530,color:#ffffff
+    classDef build fill:#e07a00,stroke:#a85b00,color:#ffffff
+    classDef stage fill:#2f6fe4,stroke:#1f4da3,color:#ffffff
+    classDef prod fill:#8338ec,stroke:#5a1fb0,color:#ffffff
+    class PR check
+    class B,S build
+    class ST stage
+    class A,P prod
+```
+
+### 💰 [AWS cost advisor](https://github.com/TashdidAlam/cost-advisor)
+
+A Python tool that finds AWS resources that cost money without being used. Fixed rules find the waste and calculate the possible savings. An optional AI step only explains the findings. The tool never changes anything in the account.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![boto3](https://img.shields.io/badge/boto3-E07A00?style=flat-square)
+![AWS Cost Explorer](https://img.shields.io/badge/AWS_Cost_Explorer-7AA116?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 ### 🛡️ [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure-hub-spoke-bicep/tree/main/azure-secure-workload)
 
 A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit in a spoke network behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. Tested live in Azure, then torn down to keep the bill happy 💸
