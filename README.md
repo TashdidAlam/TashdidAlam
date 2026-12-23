@@ -27,7 +27,7 @@
 
 I turn "can you set this up in the cloud?" into code that does it again and again.
 
-Azure Automation Engineer at BRAC IT. By morning I automate Azure and keep CI/CD pipelines flowing. By night I study AI, cloud and microservices, because my pipelines sleep but I don't. 🌙
+Hi, I'm Tashdid, Azure Automation Engineer at BRAC IT. I automate tasks and keep CI/CD pipelines flowing. I also build secure release pipelines on Azure, AWS and Kubernetes, and look for ways to cut cloud costs.
 
 - 🔭 **Now:** automating Azure with Bicep, Python and Azure DevOps pipelines, and keeping Data Factory, Databricks and Data Lake environments happy. Client cloud costs cut by 10-15%
 - 🏆 **Before:** led a team of infrastructure engineers at BJIT, where we cut client cloud costs by 20-30%
