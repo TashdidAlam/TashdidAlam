@@ -99,7 +99,7 @@ flowchart LR
 
 ### 🛟 [Self-healing Kubernetes releases](https://github.com/TashdidAlam/release-guard)
 
-A new version of an app first gets a small share of the traffic on a local Kubernetes cluster. Prometheus measures its errors and speed, and Argo Rollouts continues the release or takes it back by itself. With 20% errors in the new version, 0.65% of the requests failed in the first 10 minutes instead of 12.6%. A test in GitHub Actions repeats this on a fresh cluster, and five planned failures each have an incident report.
+A new version of an app first gets a small share of the traffic on a local Kubernetes cluster. Prometheus measures its errors and speed, and Argo Rollouts continues the release or takes it back by itself. That cut the failed requests in the first 10 minutes of a bad release from 12.6% to 0.65%. Five planned failures each have an incident report.
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
@@ -126,7 +126,7 @@ flowchart LR
 
 ### 💰 [AWS cost advisor](https://github.com/TashdidAlam/cost-advisor)
 
-A Python tool that finds AWS resources that cost money without being used. Fixed rules find the waste and calculate the possible savings. An optional AI step only explains the findings.
+A Python tool that finds AWS resources that cost money without being used. Fixed rules find the waste and calculate the possible savings. An optional AI step only explains the findings, and its text is checked for made-up amounts and resource names.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![boto3](https://img.shields.io/badge/boto3-E07A00?style=flat-square)
@@ -136,7 +136,7 @@ A Python tool that finds AWS resources that cost money without being used. Fixed
 
 ### 🛡️ [Azure hub-spoke secure workload](https://github.com/TashdidAlam/azure-hub-spoke-bicep/tree/main/azure-secure-workload)
 
-A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit in a spoke network behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. Tested live in Azure, then torn down to keep the bill happy 💸
+A private Azure platform in modular Bicep. App Service, Azure SQL, Data Factory and Databricks sit behind Private Endpoints, and the hub holds Bastion, Firewall and private DNS. An Azure DevOps pipeline lints the code, previews changes with What-If, and deploys to dev, staging and production. Tested live in Azure, then torn down to keep the bill happy 💸
 
 ![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat-square)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0067B8?style=flat-square)
@@ -173,7 +173,7 @@ flowchart LR
 
 ### 🐙 [SecureFin GitOps](https://github.com/TashdidAlam/secureFin-gitops)
 
-GitOps for a sample fintech app on AKS. One Helm chart serves dev, staging and production, and an Argo CD ApplicationSet syncs each environment and corrects drift by itself. Pull requests are checked with GitHub Actions. Also tested live in Azure, then torn down.
+GitOps for a sample fintech app on AKS. One Helm chart serves dev, staging and production, and Argo CD syncs each environment and corrects drift by itself. GitHub Actions checks every pull request. Tested live in Azure, then torn down.
 
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
