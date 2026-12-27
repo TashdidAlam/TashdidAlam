@@ -70,7 +70,7 @@ Hi, I'm Tashdid, Azure Automation Engineer at BRAC IT. I automate tasks and keep
 
 ## 🚀 Personal projects
 
-Projects I designed and built myself, from infrastructure to release and monitoring.
+Projects I designed and brought to life, from infrastructure to release and monitoring.
 
 ### 🔐 [AWS DevSecOps pipeline](https://github.com/TashdidAlam/platform-app)
 
@@ -122,6 +122,38 @@ flowchart LR
     class S,M stage
     class A prod
     class B,F check
+```
+
+### 📡 [Stack Radar](https://github.com/TashdidAlam/stack-radar)
+
+A news portal that shows which security, AI and cloud news affects the tools you use. It finds the tools and security holes in each story and puts the most urgent ones first. I planned it and led a team of AI agents that built it through reviewed pull requests. GitHub Actions brings it to Amazon EKS, tests it there and removes it again.
+
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-ED7100?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+```mermaid
+flowchart LR
+    G[🚀 GitHub Actions] -->|creates, tests, removes| EKS
+    N[📰 News feeds] --> F
+    subgraph EKS[Amazon EKS]
+        F[📥 Fetcher] --> D[(🗄️ PostgreSQL)]
+        D <--> M[🔎 Matcher]
+        D --> A[🔌 API] --> W[🖥️ Web app]
+    end
+    classDef prod fill:#8338ec,stroke:#5a1fb0,color:#ffffff
+    classDef build fill:#e07a00,stroke:#a85b00,color:#ffffff
+    classDef stage fill:#2f6fe4,stroke:#1f4da3,color:#ffffff
+    classDef check fill:#e63946,stroke:#a82530,color:#ffffff
+    class G prod
+    class N,D build
+    class F,A,W stage
+    class M check
 ```
 
 ### 💰 [AWS cost advisor](https://github.com/TashdidAlam/cost-advisor)
