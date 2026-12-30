@@ -126,7 +126,7 @@ flowchart LR
 
 ### 📡 [Stack Radar](https://github.com/TashdidAlam/stack-radar)
 
-A news portal that shows which security, AI and cloud news affects the tools you use. It finds the tools and security holes in each story and puts the most urgent ones first. I planned it and led a team of AI agents that built it through reviewed pull requests. GitHub Actions brings it to Amazon EKS, tests it there and removes it again.
+A dashboard for security, AI and cloud news. You choose the tools you use, from a list of 95, and it shows what to do today: security holes, support that ends, new patches and provider problems. It reads 64 news feeds without any AI model. Version 1 was built by a team of AI agents that I planned and led, and ran as a demo on Amazon EKS. I built version 2.0 with Claude, in pull requests that I merged.
 
 ![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-ED7100?style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
